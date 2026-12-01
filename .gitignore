@@ -1,0 +1,4 @@
+vendor/
+.phpunit.cache/
+uploads/tmp/
+cloudflared.exe
